@@ -1,0 +1,8 @@
+{
+    "sources": ["./a_sauvegarder"],
+    "destination": "./sauvegardes",
+    "exclusions": ["*.tmp", "__pycache__", ".git"],
+    "base": "backup.db",
+    "fichier_log": "backup.log"
+}
+

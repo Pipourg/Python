@@ -1,7 +1,7 @@
 [project]
 name = "exercices"
 version = "0.1.0"
-description = "Add your description here"
+description = "Exercices de python"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -9,6 +9,8 @@ dependencies = [
     "beautifulsoup4",
     "lxml",
     "typer",
+    "pytest",
+    "ruff",
 ]
 
 [project.scripts]
@@ -19,6 +21,7 @@ ex2 = "exercices.ex2:main"
 ex3 = "exercices.ex3:main"
 ex4 = "exercices.ex4:main"
 ex5 = "exercices.ex5:main"
+exfinal ="exercices.exfinal:main"
 
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]

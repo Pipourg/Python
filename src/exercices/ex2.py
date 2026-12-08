@@ -31,7 +31,8 @@ def binary_search(array, target):
 			high = mid - 1
 	print("Votre élément n'était pas dans le tableau")
 	return -1
-valeurs = list(map(int, input("Entrez des nombres séparés par des espaces : ").split()))
-binary_search(merge_sort(valeurs), int(input("Chercher un élément du tableau")))
+def main():
+	valeurs = list(map(int, input("Entrez des nombres séparés par des espaces : ").split()))
+	binary_search(merge_sort(valeurs), int(input("Chercher un élément du tableau")))
 
 
